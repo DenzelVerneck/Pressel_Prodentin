@@ -1,0 +1,6 @@
+# Ignore reference project
+pressel + link CleanseSana/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
