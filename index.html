@@ -1,19 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18073754242"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-18073754242');
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ProDentim | Advanced Oral Health Support</title>
-    
+
     <!-- SEO & Compliance -->
-    <meta name="description" content="ProDentim is a unique blend of 3.5 billion probiotics and nutrients designed to repopulate your mouth with good bacteria.">
+    <meta name="description"
+        content="ProDentim is a unique blend of 3.5 billion probiotics and nutrients designed to repopulate your mouth with good bacteria.">
     <meta name="author" content="ProDentim">
     <link rel="canonical" href="/">
 
     <!-- Performance: Preconnect & Preload -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
+
     <!-- Preload LCP Images with dynamic detection placeholder -->
     <link rel="preload" as="image" href="midia/pc.png" media="(min-width: 769px)" fetchpriority="high">
     <link rel="preload" as="image" href="midia/mobile.png" media="(max-width: 768px)" fetchpriority="high">
@@ -22,6 +34,7 @@
 
     <link rel="icon" type="image/png" href="midia/pc.png">
 </head>
+
 <body>
     <div class="overlay"></div>
 
@@ -29,11 +42,12 @@
         <div class="modal-header">
             <button class="close-btn" onclick="redirect()">×</button>
         </div>
-        
+
         <h2 class="cookie-title">Cookie Settings</h2>
-        
+
         <p class="cookie-text">
-            We use cookies and similar technologies to help personalize content, tailor and measure ads, and provide a better experience. By clicking accept, you agree to this as described in our Cookie Policy.
+            We use cookies and similar technologies to help personalize content, tailor and measure ads, and provide a
+            better experience. By clicking accept, you agree to this as described in our Cookie Policy.
         </p>
 
         <div class="buttons-group">
@@ -50,7 +64,8 @@
             <a href="contact.html" class="compliance-link">Contact Us</a>
         </div>
         <p class="disclaimer">
-            This site is not a part of the Google website or Google Inc. Additionally, This site is NOT endorsed by Google in any way. GOOGLE is a trademark of GOOGLE, Inc.
+            This site is not a part of the Google website or Google Inc. Additionally, This site is NOT endorsed by
+            Google in any way. GOOGLE is a trademark of GOOGLE, Inc.
         </p>
     </footer>
 
@@ -59,7 +74,7 @@
         const SALES_LINK = "https://prodentim.com/text.php?hop=denzel_v";
 
         function redirect(e) {
-            if(e) e.preventDefault();
+            if (e) e.preventDefault();
             window.location.href = SALES_LINK;
         }
 
@@ -68,22 +83,23 @@
         document.getElementById('reject-link').href = SALES_LINK;
 
         // Anti-Fuga (Back Button Redirect)
-        (function() {
+        (function () {
             history.pushState({}, '', location.href);
             history.pushState({}, '', location.href);
-            window.onpopstate = function() {
-                setTimeout(function() {
+            window.onpopstate = function () {
+                setTimeout(function () {
                     location.href = SALES_LINK;
                 }, 1);
             };
         })();
 
         // Click anywhere to redirect
-        document.body.addEventListener('click', function(e) {
+        document.body.addEventListener('click', function (e) {
             if (e.target.tagName === 'BODY' || e.target.classList.contains('overlay')) {
                 redirect();
             }
         });
     </script>
 </body>
+
 </html>
